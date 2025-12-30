@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Image Gallery</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1 class="title">📸 Image Gallery</h1>
+
+<div class="filter-container">
+  <button class="filter-btn active" data-category="all">All</button>
+  <button class="filter-btn" data-category="nature">Nature</button>
+  <button class="filter-btn" data-category="city">City</button>
+  <button class="filter-btn" data-category="animals">Animals</button>
+</div>
+
+<div class="gallery">
+  <img src="img1.jpg" class="gallery-item nature">
+  <img src="img2.jpg" class="gallery-item city">
+  <img src="img3.jpg" class="gallery-item animals">
+</div>
+
+<div id="lightbox">
+  <span id="close">&times;</span>
+  <img id="lightbox-img">
+  <button id="prev">&#10094;</button>
+  <button id="next">&#10095;</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
